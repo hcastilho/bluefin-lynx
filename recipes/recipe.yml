@@ -41,20 +41,6 @@ modules:
     auto-update: true
     brew-analytics: false
 
-  - type: default-flatpaks
-    configurations:
-      - scope: system
-        remove:
-          - org.mozilla.Thunderbird
-          - org.gnome.Calendar
-          - org.gnome.Contacts
-          - org.gnome.Maps
-          - org.gnome.Weather
-          - org.gnome.Clocks
-          - org.gnome.Cheese
-          - org.gnome.Tour
-          - org.gnome.Connections
-
   - type: gnome-extensions
     install:
       - 5389 # Screen Rotate — manual orientation + lock toggle (tablet mode)
